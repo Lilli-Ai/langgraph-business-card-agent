@@ -2,7 +2,7 @@
 
 A ReAct agent built with **LangGraph** and **Gemini** that reads a business card image, extracts the contact details field by field, and saves them to a CSV file. The agent decides on its own which tools to call: it reads the card first, then saves the contact, then confirms.
 
-Module 9 homework: Frameworks for AI Agents (LangChain, LangGraph).
+Built with LangChain and LangGraph.
 
 ## How it works
 
@@ -53,4 +53,4 @@ The saved CSV row is compared with the ground truth field by field:
 
 The agent also ignored the non-contact note "Sample card: fictional data", as instructed in the system prompt.
 
-Based on the structure of the [Hugging Face Agents Course](https://huggingface.co/learn/agents-course) LangGraph example.
+Inspired by the LangGraph example from the [Hugging Face Agents Course](https://huggingface.co/learn/agents-course).
